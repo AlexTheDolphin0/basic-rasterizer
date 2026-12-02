@@ -1,0 +1,9 @@
+[package]
+name = "rasterizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+color = "0.3.3"
+minifb = "0.28.0"
+rand = "0.10.2"
